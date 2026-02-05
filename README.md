@@ -30,4 +30,4 @@ A high-performance, immersive e-commerce experience built for the next generatio
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/your-username/nike-concept-store.git](https://github.com/your-username/nike-concept-store.git)
+   git clone [https://github.com/obaidurrehman72007/shoes-site.git]
